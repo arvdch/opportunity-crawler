@@ -1,44 +1,100 @@
 [
   {
-    "title": "Build AI on Kaspa",
+    "title": "Indian Overseas Bank Security Guard Online Form 2026 | Last Date : 14/09/2026",
+    "company": "",
+    "source": "ncs",
+    "url": "https://www.sarkariresult.com/2026/iob-security-guard-august26/",
+    "reason": "blocked role: \\bsecurity guard\\b"
+  },
+  {
+    "title": "Bihar Vidhan Sabha Security Guard Online Form 2024",
+    "company": "",
+    "source": "ncs",
+    "url": "https://www.sarkariresult.com/bihar/bihar-vidhan-sabha-sg-apr23/",
+    "reason": "blocked role: \\bsecurity guard\\b"
+  },
+  {
+    "title": "AAICLAS Security Screener Online Form 2023",
+    "company": "",
+    "source": "ncs",
+    "url": "https://www.sarkariresult.com/2023/aaiclas-security-screener/",
+    "reason": "blocked role: \\bsecurity screener\\b"
+  },
+  {
+    "title": "IB Security Assistant, MTS Online Form 2023",
+    "company": "",
+    "source": "ncs",
+    "url": "https://www.sarkariresult.com/2023/ib-sa-exe-mts-jan23/",
+    "reason": "blocked URL pattern: sarkariresult\\.com/.*(jan2[0-3]|nov2[0-2]|2019|2020|2021|2022|rbi-security-guards)"
+  },
+  {
+    "title": "Intelligence Bureau IB Security Assistant, MTS Online Form 2022",
+    "company": "",
+    "source": "ncs",
+    "url": "https://www.sarkariresult.com/2022/mha-ib-sa-exe-mts-nov22/",
+    "reason": "blocked URL pattern: sarkariresult\\.com/.*(jan2[0-3]|nov2[0-2]|2019|2020|2021|2022|rbi-security-guards)"
+  },
+  {
+    "title": "ESIC Social Security Officer SSO Online Form 2022",
+    "company": "",
+    "source": "ncs",
+    "url": "https://www.sarkariresult.com/2022/esic-sso-manager-mar22/",
+    "reason": "blocked URL pattern: sarkariresult\\.com/.*(jan2[0-3]|nov2[0-2]|2019|2020|2021|2022|rbi-security-guards)"
+  },
+  {
+    "title": "RBI Security Guards Online Form 2021",
+    "company": "",
+    "source": "ncs",
+    "url": "https://www.sarkariresult.com/bank/rbi-security-guards-jan21/",
+    "reason": "blocked URL pattern: sarkariresult\\.com/.*(jan2[0-3]|nov2[0-2]|2019|2020|2021|2022|rbi-security-guards)"
+  },
+  {
+    "title": "Union Bank UBI Security Guard Online Form 2019",
+    "company": "",
+    "source": "ncs",
+    "url": "https://www.sarkariresult.com/bank/union-bank-ubi-security-guard/",
+    "reason": "blocked role: \\bsecurity guard\\b"
+  },
+  {
+    "title": "Reserve Bank RBI Security Guard Online Form 2018",
+    "company": "",
+    "source": "ncs",
+    "url": "https://www.sarkariresult.com/bank/rbi-security-guard/",
+    "reason": "blocked role: \\bsecurity guard\\b"
+  },
+  {
+    "title": "MHA IB Security Assistant Online Form 2018",
+    "company": "",
+    "source": "ncs",
+    "url": "https://www.sarkariresult.com/2019/mha-ib-security-assistant/",
+    "reason": "blocked URL pattern: sarkariresult\\.com/.*(jan2[0-3]|nov2[0-2]|2019|2020|2021|2022|rbi-security-guards)"
+  },
+  {
+    "title": "ESIC Social Security Officer SSO Online Form 2018",
+    "company": "",
+    "source": "ncs",
+    "url": "https://www.sarkariresult.com/2019/esicssosep18/",
+    "reason": "blocked URL pattern: sarkariresult\\.com/.*(jan2[0-3]|nov2[0-2]|2019|2020|2021|2022|rbi-security-guards)"
+  },
+  {
+    "title": "WHAT THE HACK 2026",
     "company": "DevPost",
     "source": "google_news",
-    "url": "https://build-ai-on-kaspa.devpost.com/",
+    "url": "https://what-the-hack-2026.devpost.com/",
     "reason": "keyword-miss (score 0)"
   },
   {
-    "title": "Project-ZH Hack Day",
+    "title": "Agentic AI @ UIUC x ElevenLabs: Voice Agents Build Night",
     "company": "DevPost",
     "source": "google_news",
-    "url": "https://project-zh.devpost.com/",
+    "url": "https://agentic-ai-elevenlabs-night.devpost.com/",
     "reason": "keyword-miss (score 0)"
   },
   {
-    "title": "Alan x Qovery x AWS: AI Health Hack 2",
+    "title": "Artificiathon 2026",
     "company": "DevPost",
     "source": "google_news",
-    "url": "https://ai-health-hack-2.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Blackout 2026",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://blackout-2026.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Hackathon 2026",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://dtit-hackathon-2026.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Agents that act. Systems that answer.",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://accountable-agents.devpost.com/",
+    "url": "https://artificiathon-2026.devpost.com/",
     "reason": "keyword-miss (score 0)"
   },
   {
@@ -46,6 +102,13 @@
     "company": "DevPost",
     "source": "google_news",
     "url": "https://visionhacks.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Sapiens: A hackathon for human intelligence",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://sapiens-hackathon.devpost.com/",
     "reason": "keyword-miss (score 0)"
   },
   {
@@ -102,6 +165,20 @@
     "company": "DevPost",
     "source": "google_news",
     "url": "https://promptwarsxsyntaxsquad.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "TechArenaX Vibe Coding Challenge \u2014 Season 01",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://techarenax-vcc-s01.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Open Sourcery F26 Showcase",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://open-sourcery-f26-showcase.devpost.com/",
     "reason": "keyword-miss (score 0)"
   },
   {
@@ -186,28 +263,14 @@
     "company": "Fam",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/security-engineer-intern-at-fam-4470925821",
-    "reason": "stale LinkedIn listing: 65 days old"
+    "reason": "stale LinkedIn listing: 66 days old"
   },
   {
-    "title": "Security Operations Center Intern",
-    "company": "DG Interns Hub",
+    "title": "Junior Cloud Security Validation Engineer",
+    "company": "Upwind Security",
     "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/security-operations-center-intern-at-dg-interns-hub-4495063751",
-    "reason": "suspicious company name: DG Interns Hub"
-  },
-  {
-    "title": "Internship - Video Analyst",
-    "company": "Beyond Key",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/internship-video-analyst-at-beyond-key-4473022640",
-    "reason": "stale LinkedIn listing: 60 days old"
-  },
-  {
-    "title": "SMO ANALYST INTERNSHIP",
-    "company": "AATMIA DIGITAL MARKETING AND SECURITY PRIVATE LIMITED",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/smo-analyst-internship-at-aatmia-digital-marketing-and-security-private-limited-4448588953",
-    "reason": "stale LinkedIn listing: 114 days old"
+    "url": "https://in.linkedin.com/jobs/view/junior-cloud-security-validation-engineer-at-upwind-security-4460889886",
+    "reason": "stale LinkedIn listing: 90 days old"
   },
   {
     "title": "CYBER SECURITY ANALYST L3",
@@ -231,11 +294,18 @@
     "reason": "senior role: \\blevel\\s+[2-9]\\b"
   },
   {
+    "title": "Associate- Security Operations",
+    "company": "Mantle Solutions",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/associate-security-operations-at-mantle-solutions-4478757941",
+    "reason": "stale LinkedIn listing: 46 days old"
+  },
+  {
     "title": "Cyber Security Analyst",
     "company": "Ashirvad by aliaxis",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-at-ashirvad-by-aliaxis-4431222291",
-    "reason": "stale LinkedIn listing: 157 days old"
+    "reason": "stale LinkedIn listing: 158 days old"
   },
   {
     "title": "SOC L2 Analyst \u2013 SIEM & Incident Investigation",
@@ -249,7 +319,7 @@
     "company": "aeroqube inc.",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/soc-analyst-tier-2-at-aeroqube-inc-4320533329",
-    "reason": "stale LinkedIn listing: 389 days old"
+    "reason": "stale LinkedIn listing: 390 days old"
   },
   {
     "title": "Analyst II-Cyber Defense",
@@ -284,35 +354,35 @@
     "company": "SISA",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/soc-l1-at-sisa-4465048990",
-    "reason": "stale LinkedIn listing: 79 days old"
+    "reason": "stale LinkedIn listing: 80 days old"
   },
   {
     "title": "Information Security Analyst",
     "company": "Eurofins",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-eurofins-4475773969",
-    "reason": "stale LinkedIn listing: 50 days old"
+    "reason": "stale LinkedIn listing: 51 days old"
   },
   {
     "title": "Security Analyst Experienced",
     "company": "Ventra Health",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/security-analyst-experienced-at-ventra-health-4474953541",
-    "reason": "stale LinkedIn listing: 46 days old"
+    "reason": "stale LinkedIn listing: 47 days old"
   },
   {
     "title": "Security Analyst I",
     "company": "Fortuna Cysec",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/security-analyst-i-at-fortuna-cysec-4439306966",
-    "reason": "stale LinkedIn listing: 140 days old"
+    "reason": "stale LinkedIn listing: 141 days old"
   },
   {
     "title": "Information Security Analyst",
     "company": "Pico",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-pico-4465910294",
-    "reason": "stale LinkedIn listing: 73 days old"
+    "reason": "stale LinkedIn listing: 74 days old"
   },
   {
     "title": "Security Analyst III - IN",
@@ -333,34 +403,34 @@
     "company": "Deel",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-deel-4463857246",
-    "reason": "stale LinkedIn listing: 79 days old"
+    "reason": "stale LinkedIn listing: 80 days old"
   },
   {
     "title": "Cyber Security Associate",
     "company": "BrightLine Management Solutions",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/cyber-security-associate-at-brightline-management-solutions-4448996863",
-    "reason": "stale LinkedIn listing: 114 days old"
+    "reason": "stale LinkedIn listing: 115 days old"
   },
   {
     "title": "SOC ANALYST",
     "company": "Value Point Systems Pvt Ltd",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/soc-analyst-at-value-point-systems-pvt-ltd-4451136361",
-    "reason": "stale LinkedIn listing: 109 days old"
+    "reason": "stale LinkedIn listing: 110 days old"
   },
   {
     "title": "SOC ANALYST",
     "company": "Value Point Systems Pvt Ltd",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/soc-analyst-at-value-point-systems-pvt-ltd-4375356251",
-    "reason": "stale LinkedIn listing: 252 days old"
+    "reason": "stale LinkedIn listing: 253 days old"
   },
   {
     "title": "CYBER SECURITY ANALYST L2",
     "company": "Wipro",
     "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l2-at-wipro-4493234476",
+    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l2-at-wipro-4493225668",
     "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
   },
   {
@@ -368,14 +438,14 @@
     "company": "Cencora",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/engineer-i-cyber-incident-response-at-cencora-4454106600",
-    "reason": "stale LinkedIn listing: 93 days old"
+    "reason": "stale LinkedIn listing: 94 days old"
   },
   {
     "title": "Junior Security Analyst \u2013 WAF & HA Load Balancing",
     "company": "Pineswift Technologies",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/junior-security-analyst-%E2%80%93-waf-ha-load-balancing-at-pineswift-technologies-4449482548",
-    "reason": "stale LinkedIn listing: 114 days old"
+    "reason": "stale LinkedIn listing: 115 days old"
   },
   {
     "title": "SOC Analyst L2 \u2013 IBM QRadar & CrowdStrike",
