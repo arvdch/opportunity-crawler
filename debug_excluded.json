@@ -1,5 +1,187 @@
 [
   {
+    "title": "Hack the Ridge 2026",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://hack-the-ridge-2026.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Sapiens: A hackathon for human intelligence",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://sapiens-hackathon.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "HackSussex GameJam 2026",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://hacksussex-gamejam-2026.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "NeuroHack Fall 2026 - Rewiring Pathways: Innovative Neuroscience",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://neurohack-fall-2026.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Revolution",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://revolution-mty2026.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Women's Health Research Acceleration Challenge",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://whrac.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Hack AI x Stan",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://hackai-toronto.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Zero-G Hacks",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://zero-g-hacks.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Circuitbreak 2026: Software Hackathon",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://circuitbreak-2026.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "PromptWarsXSyntaxSquad",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://promptwarsxsyntaxsquad.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "TechArenaX Vibe Coding Challenge \u2014 Season 01",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://techarenax-vcc-s01.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Open Sourcery F26 Showcase",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://open-sourcery-f26-showcase.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Westlake_Chaparrals_Hack",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://chaparrals.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "BUILD 4 ALL",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://build4all.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "bitsxlaMarat\u00f3 2026",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://bitsxlamarato-2026.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "[GitHub] shrivenkateshwara/Best-Private-University-in-Uttar-Pradesh-UP-Top-University-in-India-SVU",
+    "company": "shrivenkateshwara",
+    "source": "github",
+    "url": "https://github.com/shrivenkateshwara/Best-Private-University-in-Uttar-Pradesh-UP-Top-University-in-India-SVU",
+    "reason": "GitHub repos are writeups/portfolios, not open positions"
+  },
+  {
+    "title": "[GitHub] Jean-Regis-M/FinBot-AEGIS-GSoC2026-Final-Report",
+    "company": "Jean-Regis-M",
+    "source": "github",
+    "url": "https://github.com/Jean-Regis-M/FinBot-AEGIS-GSoC2026-Final-Report",
+    "reason": "GitHub repos are writeups/portfolios, not open positions"
+  },
+  {
+    "title": "[GitHub] Deez-Automations/gsoc-2026-finbot-ctf",
+    "company": "Deez-Automations",
+    "source": "github",
+    "url": "https://github.com/Deez-Automations/gsoc-2026-finbot-ctf",
+    "reason": "GitHub repos are writeups/portfolios, not open positions"
+  },
+  {
+    "title": "[GitHub] KRYSTALM7/fineract-los-gsoc-2026",
+    "company": "KRYSTALM7",
+    "source": "github",
+    "url": "https://github.com/KRYSTALM7/fineract-los-gsoc-2026",
+    "reason": "GitHub repos are writeups/portfolios, not open positions"
+  },
+  {
+    "title": "[GitHub] Ananya44444/GSoC-2026-Final-Report",
+    "company": "Ananya44444",
+    "source": "github",
+    "url": "https://github.com/Ananya44444/GSoC-2026-Final-Report",
+    "reason": "GitHub repos are writeups/portfolios, not open positions"
+  },
+  {
+    "title": "[GitHub] nidhi1603/iot-panel-mcp",
+    "company": "nidhi1603",
+    "source": "github",
+    "url": "https://github.com/nidhi1603/iot-panel-mcp",
+    "reason": "GitHub repos are writeups/portfolios, not open positions"
+  },
+  {
+    "title": "[GitHub] pratyaksh-tech01/Pratyaksh-Sharma-APCSIP-2026---Cybersecurity-Website-",
+    "company": "pratyaksh-tech01",
+    "source": "github",
+    "url": "https://github.com/pratyaksh-tech01/Pratyaksh-Sharma-APCSIP-2026---Cybersecurity-Website-",
+    "reason": "GitHub repos are writeups/portfolios, not open positions"
+  },
+  {
+    "title": "[GitHub] bindaasboy19/APCSIP2026",
+    "company": "bindaasboy19",
+    "source": "github",
+    "url": "https://github.com/bindaasboy19/APCSIP2026",
+    "reason": "GitHub repos are writeups/portfolios, not open positions"
+  },
+  {
+    "title": "[GitHub] JUN41DS2709/APCSIP-2026-UP-Police-Cyber-Security-Internship",
+    "company": "JUN41DS2709",
+    "source": "github",
+    "url": "https://github.com/JUN41DS2709/APCSIP-2026-UP-Police-Cyber-Security-Internship",
+    "reason": "GitHub repos are writeups/portfolios, not open positions"
+  },
+  {
+    "title": "[GitHub] hrs182/apcsip-2026-363-project",
+    "company": "hrs182",
+    "source": "github",
+    "url": "https://github.com/hrs182/apcsip-2026-363-project",
+    "reason": "GitHub repos are writeups/portfolios, not open positions"
+  },
+  {
+    "title": "[GitHub] Gurpreetkaur2006/TRACELNS",
+    "company": "Gurpreetkaur2006",
+    "source": "github",
+    "url": "https://github.com/Gurpreetkaur2006/TRACELNS",
+    "reason": "GitHub repos are writeups/portfolios, not open positions"
+  },
+  {
     "title": "[AICTE] All InternshipsLiveEvery live opening across Bharat",
     "company": "AICTE",
     "source": "govt_portals",
@@ -4953,28 +5135,28 @@
     "company": "Fam",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/security-engineer-intern-at-fam-4470925821",
-    "reason": "stale LinkedIn listing: 70 days old"
+    "reason": "stale LinkedIn listing: 71 days old"
   },
   {
     "title": "Internship - Video Analyst",
     "company": "Beyond Key",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/internship-video-analyst-at-beyond-key-4473022640",
-    "reason": "stale LinkedIn listing: 65 days old"
+    "reason": "stale LinkedIn listing: 66 days old"
   },
   {
     "title": "SMO ANALYST INTERNSHIP",
     "company": "AATMIA DIGITAL MARKETING AND SECURITY PRIVATE LIMITED",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/smo-analyst-internship-at-aatmia-digital-marketing-and-security-private-limited-4448588953",
-    "reason": "stale LinkedIn listing: 119 days old"
+    "reason": "stale LinkedIn listing: 120 days old"
   },
   {
     "title": "Junior Cloud Security Validation Engineer",
     "company": "Upwind Security",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/junior-cloud-security-validation-engineer-at-upwind-security-4460889886",
-    "reason": "stale LinkedIn listing: 94 days old"
+    "reason": "stale LinkedIn listing: 95 days old"
   },
   {
     "title": "CYBER SECURITY ANALYST L3",
@@ -5002,28 +5184,28 @@
     "company": "Mantle Solutions",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/associate-security-operations-at-mantle-solutions-4478757941",
-    "reason": "stale LinkedIn listing: 50 days old"
+    "reason": "stale LinkedIn listing: 51 days old"
   },
   {
     "title": "Cyber Security Analyst",
     "company": "Ashirvad by aliaxis",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-at-ashirvad-by-aliaxis-4431222291",
-    "reason": "stale LinkedIn listing: 162 days old"
+    "reason": "stale LinkedIn listing: 163 days old"
   },
   {
     "title": "Cybersecurity Analyst I",
     "company": "Avnet",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/cybersecurity-analyst-i-at-avnet-4480502173",
-    "reason": "stale LinkedIn listing: 47 days old"
+    "reason": "stale LinkedIn listing: 48 days old"
   },
   {
     "title": "SOC Analyst (Tier 2)",
     "company": "aeroqube inc.",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/soc-analyst-tier-2-at-aeroqube-inc-4320533329",
-    "reason": "stale LinkedIn listing: 394 days old"
+    "reason": "stale LinkedIn listing: 395 days old"
   },
   {
     "title": "Analyst II-Cyber Defense",
@@ -5040,6 +5222,20 @@
     "reason": "senior role: \\b(security|cyber|soc|infosec|analyst|engineer)\\b.{0,50}\\bii\\b"
   },
   {
+    "title": "Security Analyst II",
+    "company": "Cyderes",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/security-analyst-ii-at-cyderes-4498194015",
+    "reason": "senior role: \\b(security|cyber|soc|infosec|analyst|engineer)\\b.{0,50}\\bii\\b"
+  },
+  {
+    "title": "MDR Analyst L2",
+    "company": "Varonis",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/mdr-analyst-l2-at-varonis-4497683424",
+    "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
+  },
+  {
     "title": "Intrusion Analyst III",
     "company": "Walmart Global Tech India",
     "source": "linkedin",
@@ -5047,18 +5243,11 @@
     "reason": "senior role: \\b(security|cyber|soc|infosec|analyst|engineer)\\b.{0,50}\\biii\\b"
   },
   {
-    "title": "Information Security Analyst II",
-    "company": "Rocket India",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/information-security-analyst-ii-at-rocket-india-4492964895",
-    "reason": "senior role: \\b(security|cyber|soc|infosec|analyst|engineer)\\b.{0,50}\\bii\\b"
-  },
-  {
     "title": "Information Security Analyst",
     "company": "Eurofins",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-eurofins-4475773969",
-    "reason": "stale LinkedIn listing: 55 days old"
+    "reason": "stale LinkedIn listing: 56 days old"
   },
   {
     "title": "CYBER SECURITY ANALYST L3",
@@ -5066,20 +5255,6 @@
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l3-at-wipro-4488469298",
     "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
-  },
-  {
-    "title": "Security Analyst Experienced",
-    "company": "Ventra Health",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/security-analyst-experienced-at-ventra-health-4474953541",
-    "reason": "stale LinkedIn listing: 51 days old"
-  },
-  {
-    "title": "Security Analyst II",
-    "company": "Cyderes",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/security-analyst-ii-at-cyderes-4497608592",
-    "reason": "senior role: \\b(security|cyber|soc|infosec|analyst|engineer)\\b.{0,50}\\bii\\b"
   },
   {
     "title": "SOC L2 Analyst \u2013 SIEM & Incident Investigation",
@@ -5093,14 +5268,14 @@
     "company": "Fortuna Cysec",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/security-analyst-i-at-fortuna-cysec-4439306966",
-    "reason": "stale LinkedIn listing: 145 days old"
+    "reason": "stale LinkedIn listing: 146 days old"
   },
   {
     "title": "Information Security Analyst",
     "company": "Pico",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-pico-4465910294",
-    "reason": "stale LinkedIn listing: 78 days old"
+    "reason": "stale LinkedIn listing: 79 days old"
   },
   {
     "title": "Security Analyst III - IN",
@@ -5121,41 +5296,34 @@
     "company": "Deel",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-deel-4463857246",
-    "reason": "stale LinkedIn listing: 84 days old"
+    "reason": "stale LinkedIn listing: 85 days old"
   },
   {
     "title": "Cyber Security Associate",
     "company": "BrightLine Management Solutions",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/cyber-security-associate-at-brightline-management-solutions-4448996863",
-    "reason": "stale LinkedIn listing: 119 days old"
+    "reason": "stale LinkedIn listing: 120 days old"
   },
   {
     "title": "SOC ANALYST",
     "company": "Value Point Systems Pvt Ltd",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/soc-analyst-at-value-point-systems-pvt-ltd-4451136361",
-    "reason": "stale LinkedIn listing: 114 days old"
-  },
-  {
-    "title": "SOC ANALYST",
-    "company": "Value Point Systems Pvt Ltd",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/soc-analyst-at-value-point-systems-pvt-ltd-4375356251",
-    "reason": "stale LinkedIn listing: 257 days old"
+    "reason": "stale LinkedIn listing: 115 days old"
   },
   {
     "title": "CYBER SECURITY ANALYST L2",
     "company": "Wipro",
     "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l2-at-wipro-4496300478",
+    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l2-at-wipro-4496095642",
     "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
   },
   {
     "title": "CYBER SECURITY ANALYST L2",
     "company": "Wipro",
     "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l2-at-wipro-4493234476",
+    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l2-at-wipro-4493225668",
     "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
   },
   {
@@ -5163,14 +5331,7 @@
     "company": "Pineswift Technologies",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/junior-security-analyst-%E2%80%93-waf-ha-load-balancing-at-pineswift-technologies-4449482548",
-    "reason": "stale LinkedIn listing: 119 days old"
-  },
-  {
-    "title": "Junior Analyst \u2013 Investigations & Insider Threat",
-    "company": "MitKat Advisory",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/junior-analyst-%E2%80%93-investigations-insider-threat-at-mitkat-advisory-4463503977",
-    "reason": "stale LinkedIn listing: 85 days old"
+    "reason": "stale LinkedIn listing: 120 days old"
   },
   {
     "title": "L3 SOC Analyst",
@@ -5178,187 +5339,5 @@
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/l3-soc-analyst-at-ust-4475694596",
     "reason": "senior role: \\bl[23456]\\s+(soc|security|cyber|infosec)\\s+(analyst|engineer|specialist)\\b"
-  },
-  {
-    "title": "[GitHub] shrivenkateshwara/Best-Private-University-in-Uttar-Pradesh-UP-Top-University-in-India-SVU",
-    "company": "shrivenkateshwara",
-    "source": "github",
-    "url": "https://github.com/shrivenkateshwara/Best-Private-University-in-Uttar-Pradesh-UP-Top-University-in-India-SVU",
-    "reason": "GitHub repos are writeups/portfolios, not open positions"
-  },
-  {
-    "title": "[GitHub] Jean-Regis-M/FinBot-AEGIS-GSoC2026-Final-Report",
-    "company": "Jean-Regis-M",
-    "source": "github",
-    "url": "https://github.com/Jean-Regis-M/FinBot-AEGIS-GSoC2026-Final-Report",
-    "reason": "GitHub repos are writeups/portfolios, not open positions"
-  },
-  {
-    "title": "[GitHub] Deez-Automations/gsoc-2026-finbot-ctf",
-    "company": "Deez-Automations",
-    "source": "github",
-    "url": "https://github.com/Deez-Automations/gsoc-2026-finbot-ctf",
-    "reason": "GitHub repos are writeups/portfolios, not open positions"
-  },
-  {
-    "title": "[GitHub] KRYSTALM7/fineract-los-gsoc-2026",
-    "company": "KRYSTALM7",
-    "source": "github",
-    "url": "https://github.com/KRYSTALM7/fineract-los-gsoc-2026",
-    "reason": "GitHub repos are writeups/portfolios, not open positions"
-  },
-  {
-    "title": "[GitHub] Ananya44444/GSoC-2026-Final-Report",
-    "company": "Ananya44444",
-    "source": "github",
-    "url": "https://github.com/Ananya44444/GSoC-2026-Final-Report",
-    "reason": "GitHub repos are writeups/portfolios, not open positions"
-  },
-  {
-    "title": "[GitHub] nidhi1603/iot-panel-mcp",
-    "company": "nidhi1603",
-    "source": "github",
-    "url": "https://github.com/nidhi1603/iot-panel-mcp",
-    "reason": "GitHub repos are writeups/portfolios, not open positions"
-  },
-  {
-    "title": "[GitHub] pratyaksh-tech01/Pratyaksh-Sharma-APCSIP-2026---Cybersecurity-Website-",
-    "company": "pratyaksh-tech01",
-    "source": "github",
-    "url": "https://github.com/pratyaksh-tech01/Pratyaksh-Sharma-APCSIP-2026---Cybersecurity-Website-",
-    "reason": "GitHub repos are writeups/portfolios, not open positions"
-  },
-  {
-    "title": "[GitHub] bindaasboy19/APCSIP2026",
-    "company": "bindaasboy19",
-    "source": "github",
-    "url": "https://github.com/bindaasboy19/APCSIP2026",
-    "reason": "GitHub repos are writeups/portfolios, not open positions"
-  },
-  {
-    "title": "[GitHub] JUN41DS2709/APCSIP-2026-UP-Police-Cyber-Security-Internship",
-    "company": "JUN41DS2709",
-    "source": "github",
-    "url": "https://github.com/JUN41DS2709/APCSIP-2026-UP-Police-Cyber-Security-Internship",
-    "reason": "GitHub repos are writeups/portfolios, not open positions"
-  },
-  {
-    "title": "[GitHub] hrs182/apcsip-2026-363-project",
-    "company": "hrs182",
-    "source": "github",
-    "url": "https://github.com/hrs182/apcsip-2026-363-project",
-    "reason": "GitHub repos are writeups/portfolios, not open positions"
-  },
-  {
-    "title": "[GitHub] Gurpreetkaur2006/TRACELNS",
-    "company": "Gurpreetkaur2006",
-    "source": "github",
-    "url": "https://github.com/Gurpreetkaur2006/TRACELNS",
-    "reason": "GitHub repos are writeups/portfolios, not open positions"
-  },
-  {
-    "title": "VisionHacks",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://visionhacks.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Sapiens: A hackathon for human intelligence",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://sapiens-hackathon.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "HackSussex GameJam 2026",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://hacksussex-gamejam-2026.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "NeuroHack Fall 2026 - Rewiring Pathways: Innovative Neuroscience",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://neurohack-fall-2026.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Revolution",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://revolution-mty2026.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Women's Health Research Acceleration Challenge",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://whrac.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Hack AI x Stan",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://hackai-toronto.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Zero-G Hacks",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://zero-g-hacks.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Circuitbreak 2026: Software Hackathon",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://circuitbreak-2026.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "PromptWarsXSyntaxSquad",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://promptwarsxsyntaxsquad.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "TechArenaX Vibe Coding Challenge \u2014 Season 01",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://techarenax-vcc-s01.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Open Sourcery F26 Showcase",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://open-sourcery-f26-showcase.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "FRONTIER//26",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://frontier26.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Westlake_Chaparrals_Hack",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://chaparrals.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "BUILD 4 ALL",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://build4all.devpost.com/",
-    "reason": "keyword-miss (score 0)"
   }
 ]
