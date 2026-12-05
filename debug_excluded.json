@@ -1,68 +1,5 @@
 [
   {
-    "title": "super{set} Hackathon: Making Agents Reliable in the Enterprise",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://superset-reliable-enterprise.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Hack the Ridge 2026",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://hack-the-ridge-2026.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "VassarHacks 2026",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://vassarhacks-2026.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "northstar",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://northstar.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Sapiens: A hackathon for human intelligence",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://sapiens-hackathon.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "HackSussex GameJam 2026",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://hacksussex-gamejam-2026.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "NeuroHack Fall 2026 - Rewiring Pathways: Innovative Neuroscience",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://neurohack-fall-2026.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Revolution",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://revolution-mty2026.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Hack AI x Stan",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://hackai-toronto.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
     "title": "Circuitbreak 2026: Software Hackathon",
     "company": "DevPost",
     "source": "google_news",
@@ -84,24 +21,87 @@
     "reason": "keyword-miss (score 0)"
   },
   {
-    "title": "Westlake_Chaparrals_Hack",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://chaparrals.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "BUILD 4 ALL",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://build4all.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
     "title": "bitsxlaMarat\u00f3 2026",
     "company": "DevPost",
     "source": "google_news",
     "url": "https://bitsxlamarato-2026.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Algosoup FDE Hackathon",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://algosoup-fde-hackathon.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "hack::peel 2026",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://hack-peel.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Arioron Think 2026",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://arioron-think-2026.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Ryze Hacks 2026",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://ryzehacks.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Women in Data 2026",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://women-in-data-2026.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "U-Tec Hackathon Gamma",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://u-tec-hackathon-gamma.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Hack4Service: AcessHack",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://hack4service-neurohack.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "OVO Hack 48",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://ovo-hack-48.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "Hackstead: Winterfest",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://hackstead.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "hack55",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://hack55.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "ForgeHacks December 2026",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://forgehacks-december-2026.devpost.com/",
     "reason": "keyword-miss (score 0)"
   },
   {
@@ -186,20 +186,34 @@
     "company": "Fam",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/security-engineer-intern-at-fam-4470925821",
-    "reason": "stale LinkedIn listing: 72 days old"
+    "reason": "stale LinkedIn listing: 73 days old"
+  },
+  {
+    "title": "Internship - Video Analyst",
+    "company": "Beyond Key",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/internship-video-analyst-at-beyond-key-4473022640",
+    "reason": "stale LinkedIn listing: 68 days old"
+  },
+  {
+    "title": "SMO ANALYST INTERNSHIP",
+    "company": "AATMIA DIGITAL MARKETING AND SECURITY PRIVATE LIMITED",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/smo-analyst-internship-at-aatmia-digital-marketing-and-security-private-limited-4448588953",
+    "reason": "stale LinkedIn listing: 122 days old"
   },
   {
     "title": "Junior Cloud Security Validation Engineer",
     "company": "Upwind Security",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/junior-cloud-security-validation-engineer-at-upwind-security-4460889886",
-    "reason": "stale LinkedIn listing: 96 days old"
+    "reason": "stale LinkedIn listing: 97 days old"
   },
   {
     "title": "CYBER SECURITY ANALYST L3",
     "company": "Wipro",
     "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l3-at-wipro-4488469298",
+    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l3-at-wipro-4487851832",
     "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
   },
   {
@@ -210,13 +224,6 @@
     "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
   },
   {
-    "title": "Cyber Security Analyst",
-    "company": "Ashirvad by aliaxis",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-at-ashirvad-by-aliaxis-4431222291",
-    "reason": "stale LinkedIn listing: 164 days old"
-  },
-  {
     "title": "Security Operations Center (SOC) Analyst \u2013 Level 2",
     "company": "TOCUMULUS",
     "source": "linkedin",
@@ -224,32 +231,32 @@
     "reason": "senior role: \\blevel\\s+[2-9]\\b"
   },
   {
-    "title": "Security Analyst II",
-    "company": "Cyderes",
+    "title": "Associate- Security Operations",
+    "company": "Mantle Solutions",
     "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/security-analyst-ii-at-cyderes-4498194015",
-    "reason": "senior role: \\b(security|cyber|soc|infosec|analyst|engineer)\\b.{0,50}\\bii\\b"
+    "url": "https://in.linkedin.com/jobs/view/associate-security-operations-at-mantle-solutions-4478757941",
+    "reason": "stale LinkedIn listing: 53 days old"
+  },
+  {
+    "title": "Cyber Security Analyst",
+    "company": "Ashirvad by aliaxis",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-at-ashirvad-by-aliaxis-4431222291",
+    "reason": "stale LinkedIn listing: 165 days old"
   },
   {
     "title": "Cybersecurity Analyst I",
     "company": "Avnet",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/cybersecurity-analyst-i-at-avnet-4480502173",
-    "reason": "stale LinkedIn listing: 49 days old"
+    "reason": "stale LinkedIn listing: 50 days old"
   },
   {
-    "title": "SOC L2 Analyst \u2013 SIEM & Incident Investigation",
-    "company": "UST",
+    "title": "SOC Analyst (Tier 2)",
+    "company": "aeroqube inc.",
     "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/soc-l2-analyst-%E2%80%93-siem-incident-investigation-at-ust-4492390679",
-    "reason": "senior role: \\bsoc\\s+l[23456]\\b"
-  },
-  {
-    "title": "Intrusion Analyst III",
-    "company": "Walmart Global Tech India",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/intrusion-analyst-iii-at-walmart-global-tech-india-4475240828",
-    "reason": "senior role: \\b(security|cyber|soc|infosec|analyst|engineer)\\b.{0,50}\\biii\\b"
+    "url": "https://in.linkedin.com/jobs/view/soc-analyst-tier-2-at-aeroqube-inc-4320533329",
+    "reason": "stale LinkedIn listing: 397 days old"
   },
   {
     "title": "Analyst II-Cyber Defense",
@@ -259,13 +266,6 @@
     "reason": "senior role: \\b(security|cyber|soc|infosec|analyst|engineer)\\b.{0,50}\\bii\\b"
   },
   {
-    "title": "Associate- Security Operations",
-    "company": "Mantle Solutions",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/associate-security-operations-at-mantle-solutions-4478757941",
-    "reason": "stale LinkedIn listing: 52 days old"
-  },
-  {
     "title": "Cybersecurity Analyst II",
     "company": "Avnet",
     "source": "linkedin",
@@ -273,18 +273,11 @@
     "reason": "senior role: \\b(security|cyber|soc|infosec|analyst|engineer)\\b.{0,50}\\bii\\b"
   },
   {
-    "title": "Security Analyst I",
-    "company": "Fortuna Cysec",
+    "title": "Security Analyst II",
+    "company": "Cyderes",
     "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/security-analyst-i-at-fortuna-cysec-4439306966",
-    "reason": "stale LinkedIn listing: 147 days old"
-  },
-  {
-    "title": "Information Security Analyst",
-    "company": "Pico",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-pico-4465910294",
-    "reason": "stale LinkedIn listing: 80 days old"
+    "url": "https://in.linkedin.com/jobs/view/security-analyst-ii-at-cyderes-4498194015",
+    "reason": "senior role: \\b(security|cyber|soc|infosec|analyst|engineer)\\b.{0,50}\\bii\\b"
   },
   {
     "title": "MDR Analyst L2",
@@ -292,6 +285,48 @@
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/mdr-analyst-l2-at-varonis-4497683424",
     "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
+  },
+  {
+    "title": "Intrusion Analyst III",
+    "company": "Walmart Global Tech India",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/intrusion-analyst-iii-at-walmart-global-tech-india-4475240828",
+    "reason": "senior role: \\b(security|cyber|soc|infosec|analyst|engineer)\\b.{0,50}\\biii\\b"
+  },
+  {
+    "title": "Information Security Analyst",
+    "company": "Eurofins",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-eurofins-4475773969",
+    "reason": "stale LinkedIn listing: 58 days old"
+  },
+  {
+    "title": "CYBER SECURITY ANALYST L3",
+    "company": "Wipro",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l3-at-wipro-4488469298",
+    "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
+  },
+  {
+    "title": "SOC L2 Analyst \u2013 SIEM & Incident Investigation",
+    "company": "UST",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/soc-l2-analyst-%E2%80%93-siem-incident-investigation-at-ust-4492390679",
+    "reason": "senior role: \\bsoc\\s+l[23456]\\b"
+  },
+  {
+    "title": "Security Analyst I",
+    "company": "Fortuna Cysec",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/security-analyst-i-at-fortuna-cysec-4439306966",
+    "reason": "stale LinkedIn listing: 148 days old"
+  },
+  {
+    "title": "Information Security Analyst",
+    "company": "Pico",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-pico-4465910294",
+    "reason": "stale LinkedIn listing: 81 days old"
   },
   {
     "title": "Security Analyst III - IN",
@@ -312,35 +347,21 @@
     "company": "Deel",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-deel-4463857246",
-    "reason": "stale LinkedIn listing: 86 days old"
-  },
-  {
-    "title": "Information Security Analyst",
-    "company": "Eurofins",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-eurofins-4475773969",
-    "reason": "stale LinkedIn listing: 57 days old"
+    "reason": "stale LinkedIn listing: 87 days old"
   },
   {
     "title": "Cyber Security Associate",
     "company": "BrightLine Management Solutions",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/cyber-security-associate-at-brightline-management-solutions-4448996863",
-    "reason": "stale LinkedIn listing: 121 days old"
+    "reason": "stale LinkedIn listing: 122 days old"
   },
   {
     "title": "SOC ANALYST",
     "company": "Value Point Systems Pvt Ltd",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/soc-analyst-at-value-point-systems-pvt-ltd-4451136361",
-    "reason": "stale LinkedIn listing: 116 days old"
-  },
-  {
-    "title": "SOC ANALYST",
-    "company": "Value Point Systems Pvt Ltd",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/soc-analyst-at-value-point-systems-pvt-ltd-4375356251",
-    "reason": "stale LinkedIn listing: 259 days old"
+    "reason": "stale LinkedIn listing: 117 days old"
   },
   {
     "title": "CYBER SECURITY ANALYST L2",
@@ -353,7 +374,7 @@
     "title": "CYBER SECURITY ANALYST L2",
     "company": "Wipro",
     "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l2-at-wipro-4493233465",
+    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l2-at-wipro-4493225668",
     "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
   },
   {
@@ -361,14 +382,14 @@
     "company": "Pineswift Technologies",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/junior-security-analyst-%E2%80%93-waf-ha-load-balancing-at-pineswift-technologies-4449482548",
-    "reason": "stale LinkedIn listing: 121 days old"
+    "reason": "stale LinkedIn listing: 122 days old"
   },
   {
     "title": "Junior Analyst \u2013 Investigations & Insider Threat",
     "company": "MitKat Advisory",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/junior-analyst-%E2%80%93-investigations-insider-threat-at-mitkat-advisory-4463503977",
-    "reason": "stale LinkedIn listing: 87 days old"
+    "reason": "stale LinkedIn listing: 88 days old"
   },
   {
     "title": "L3 SOC Analyst",
