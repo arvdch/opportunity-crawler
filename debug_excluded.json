@@ -186,14 +186,28 @@
     "company": "Fam",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/security-engineer-intern-at-fam-4470925821",
-    "reason": "stale LinkedIn listing: 83 days old"
+    "reason": "stale LinkedIn listing: 84 days old"
+  },
+  {
+    "title": "Internship - Video Analyst",
+    "company": "Beyond Key",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/internship-video-analyst-at-beyond-key-4473022640",
+    "reason": "stale LinkedIn listing: 79 days old"
+  },
+  {
+    "title": "SMO ANALYST INTERNSHIP",
+    "company": "AATMIA DIGITAL MARKETING AND SECURITY PRIVATE LIMITED",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/smo-analyst-internship-at-aatmia-digital-marketing-and-security-private-limited-4448588953",
+    "reason": "stale LinkedIn listing: 133 days old"
   },
   {
     "title": "Junior Cloud Security Validation Engineer",
     "company": "Upwind Security",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/junior-cloud-security-validation-engineer-at-upwind-security-4460889886",
-    "reason": "stale LinkedIn listing: 107 days old"
+    "reason": "stale LinkedIn listing: 108 days old"
   },
   {
     "title": "CYBER SECURITY ANALYST L3",
@@ -221,21 +235,21 @@
     "company": "Mantle Solutions",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/associate-security-operations-at-mantle-solutions-4478757941",
-    "reason": "stale LinkedIn listing: 63 days old"
+    "reason": "stale LinkedIn listing: 64 days old"
   },
   {
     "title": "Cybersecurity Analyst I",
     "company": "Avnet",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/cybersecurity-analyst-i-at-avnet-4480502173",
-    "reason": "stale LinkedIn listing: 60 days old"
+    "reason": "stale LinkedIn listing: 61 days old"
   },
   {
     "title": "SOC Analyst (Tier 2)",
     "company": "aeroqube inc.",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/soc-analyst-tier-2-at-aeroqube-inc-4320533329",
-    "reason": "stale LinkedIn listing: 407 days old"
+    "reason": "stale LinkedIn listing: 408 days old"
   },
   {
     "title": "Analyst II-Cyber Defense",
@@ -256,14 +270,14 @@
     "company": "Arrise Solutions (India) Pvt. Ltd.",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/security-analyst-at-arrise-solutions-india-pvt-ltd-4494385218",
-    "reason": "stale LinkedIn listing: 46 days old"
+    "reason": "stale LinkedIn listing: 47 days old"
   },
   {
     "title": "SOC Analyst",
     "company": "Resillion",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/soc-analyst-at-resillion-4482533971",
-    "reason": "stale LinkedIn listing: 48 days old"
+    "reason": "stale LinkedIn listing: 49 days old"
   },
   {
     "title": "Intrusion Analyst III",
@@ -284,70 +298,28 @@
     "company": "Eurofins",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-eurofins-4475773969",
-    "reason": "stale LinkedIn listing: 68 days old"
-  },
-  {
-    "title": "CYBER SECURITY ANALYST L3",
-    "company": "Wipro",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l3-at-wipro-4496090716",
-    "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
-  },
-  {
-    "title": "SOC L2 Analyst \u2013 SIEM & Incident Investigation",
-    "company": "UST",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/soc-l2-analyst-%E2%80%93-siem-incident-investigation-at-ust-4492390679",
-    "reason": "senior role: \\bsoc\\s+l[23456]\\b"
+    "reason": "stale LinkedIn listing: 69 days old"
   },
   {
     "title": "Security Analyst I",
     "company": "Fortuna Cysec",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/security-analyst-i-at-fortuna-cysec-4439306966",
-    "reason": "stale LinkedIn listing: 158 days old"
-  },
-  {
-    "title": "Information Security Analyst",
-    "company": "Pico",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-pico-4465910294",
-    "reason": "stale LinkedIn listing: 91 days old"
-  },
-  {
-    "title": "Security Analyst III - IN",
-    "company": "Rackspace",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/security-analyst-iii-in-at-rackspace-4493739325",
-    "reason": "senior role: \\b(security|cyber|soc|infosec|analyst|engineer)\\b.{0,50}\\biii\\b"
-  },
-  {
-    "title": "IT Security Analyst (Intermediate)",
-    "company": "GuestTek Interactive Entertainment Ltd.",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/it-security-analyst-intermediate-at-guesttek-interactive-entertainment-ltd-4492389013",
-    "reason": "senior role: \\b(security|cyber|soc|infosec|it)\\b.{0,30}\\bintermediate\\b"
-  },
-  {
-    "title": "SOC Analyst - Level 2",
-    "company": "Evolution Cloud Services (EVOCS)",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/soc-analyst-level-2-at-evolution-cloud-services-evocs-4483541508",
-    "reason": "senior role: \\blevel\\s+[2-9]\\b"
+    "reason": "stale LinkedIn listing: 159 days old"
   },
   {
     "title": "Cyber Security Associate",
     "company": "BrightLine Management Solutions",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/cyber-security-associate-at-brightline-management-solutions-4448996863",
-    "reason": "stale LinkedIn listing: 132 days old"
+    "reason": "stale LinkedIn listing: 133 days old"
   },
   {
     "title": "SOC ANALYST",
     "company": "Value Point Systems Pvt Ltd",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/soc-analyst-at-value-point-systems-pvt-ltd-4451136361",
-    "reason": "stale LinkedIn listing: 127 days old"
+    "reason": "stale LinkedIn listing: 128 days old"
   },
   {
     "title": "CYBER SECURITY ANALYST L2",
@@ -368,14 +340,35 @@
     "company": "Pineswift Technologies",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/junior-endpoint-security-analyst-at-pineswift-technologies-4483355430",
-    "reason": "stale LinkedIn listing: 52 days old"
+    "reason": "stale LinkedIn listing: 53 days old"
   },
   {
     "title": "Junior Security Analyst \u2013 WAF & HA Load Balancing",
     "company": "Pineswift Technologies",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/junior-security-analyst-%E2%80%93-waf-ha-load-balancing-at-pineswift-technologies-4449482548",
-    "reason": "stale LinkedIn listing: 132 days old"
+    "reason": "stale LinkedIn listing: 133 days old"
+  },
+  {
+    "title": "Junior Analyst \u2013 Investigations & Insider Threat",
+    "company": "MitKat Advisory",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/junior-analyst-%E2%80%93-investigations-insider-threat-at-mitkat-advisory-4463503977",
+    "reason": "stale LinkedIn listing: 99 days old"
+  },
+  {
+    "title": "CYBER SECURITY ANALYST L3",
+    "company": "Wipro",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l3-at-wipro-4501734876",
+    "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
+  },
+  {
+    "title": "Security Analyst III - IN",
+    "company": "Rackspace",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/security-analyst-iii-in-at-rackspace-4493739325",
+    "reason": "senior role: \\b(security|cyber|soc|infosec|analyst|engineer)\\b.{0,50}\\biii\\b"
   },
   {
     "title": "L3 SOC Analyst",
@@ -383,6 +376,20 @@
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/l3-soc-analyst-at-ust-4475694596",
     "reason": "senior role: \\bl[23456]\\s+(soc|security|cyber|infosec)\\s+(analyst|engineer|specialist)\\b"
+  },
+  {
+    "title": "IT Security Analyst (Intermediate)",
+    "company": "GuestTek Interactive Entertainment Ltd.",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/it-security-analyst-intermediate-at-guesttek-interactive-entertainment-ltd-4492389013",
+    "reason": "senior role: \\b(security|cyber|soc|infosec|it)\\b.{0,30}\\bintermediate\\b"
+  },
+  {
+    "title": "Information Security Analyst",
+    "company": "Pico",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-pico-4465910294",
+    "reason": "stale LinkedIn listing: 92 days old"
   },
   {
     "title": "SOC Analyst L2",
