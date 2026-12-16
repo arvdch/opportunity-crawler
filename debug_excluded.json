@@ -14,13 +14,6 @@
     "reason": "keyword-miss (score 0)"
   },
   {
-    "title": "hack55",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://hack55.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
     "title": "Larpathon",
     "company": "DevPost",
     "source": "google_news",
@@ -95,6 +88,13 @@
     "company": "DevPost",
     "source": "google_news",
     "url": "https://morocco-dev-challenge-2027.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "LyfeHacks 2027",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://lyfehacks.devpost.com/",
     "reason": "keyword-miss (score 0)"
   },
   {
@@ -273,13 +273,6 @@
     "reason": "stale LinkedIn listing: 47 days old"
   },
   {
-    "title": "SOC Analyst",
-    "company": "Resillion",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/soc-analyst-at-resillion-4482533971",
-    "reason": "stale LinkedIn listing: 49 days old"
-  },
-  {
     "title": "Intrusion Analyst III",
     "company": "Walmart Global Tech India",
     "source": "linkedin",
@@ -301,6 +294,20 @@
     "reason": "stale LinkedIn listing: 69 days old"
   },
   {
+    "title": "CYBER SECURITY ANALYST L3",
+    "company": "Wipro",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l3-at-wipro-4496090716",
+    "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
+  },
+  {
+    "title": "SOC L2 Analyst \u2013 SIEM & Incident Investigation",
+    "company": "UST",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/soc-l2-analyst-%E2%80%93-siem-incident-investigation-at-ust-4492390679",
+    "reason": "senior role: \\bsoc\\s+l[23456]\\b"
+  },
+  {
     "title": "Security Analyst I",
     "company": "Fortuna Cysec",
     "source": "linkedin",
@@ -308,11 +315,32 @@
     "reason": "stale LinkedIn listing: 159 days old"
   },
   {
-    "title": "Cyber Security Associate",
-    "company": "BrightLine Management Solutions",
+    "title": "Information Security Analyst",
+    "company": "Pico",
     "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/cyber-security-associate-at-brightline-management-solutions-4448996863",
-    "reason": "stale LinkedIn listing: 133 days old"
+    "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-pico-4465910294",
+    "reason": "stale LinkedIn listing: 92 days old"
+  },
+  {
+    "title": "Security Analyst III - IN",
+    "company": "Rackspace",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/security-analyst-iii-in-at-rackspace-4493739325",
+    "reason": "senior role: \\b(security|cyber|soc|infosec|analyst|engineer)\\b.{0,50}\\biii\\b"
+  },
+  {
+    "title": "IT Security Analyst (Intermediate)",
+    "company": "GuestTek Interactive Entertainment Ltd.",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/it-security-analyst-intermediate-at-guesttek-interactive-entertainment-ltd-4492389013",
+    "reason": "senior role: \\b(security|cyber|soc|infosec|it)\\b.{0,30}\\bintermediate\\b"
+  },
+  {
+    "title": "SOC Analyst - Level 2",
+    "company": "Evolution Cloud Services (EVOCS)",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/soc-analyst-level-2-at-evolution-cloud-services-evocs-4483541508",
+    "reason": "senior role: \\blevel\\s+[2-9]\\b"
   },
   {
     "title": "SOC ANALYST",
@@ -322,10 +350,17 @@
     "reason": "stale LinkedIn listing: 128 days old"
   },
   {
+    "title": "SOC ANALYST",
+    "company": "Value Point Systems Pvt Ltd",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/soc-analyst-at-value-point-systems-pvt-ltd-4375356251",
+    "reason": "stale LinkedIn listing: 271 days old"
+  },
+  {
     "title": "CYBER SECURITY ANALYST L2",
     "company": "Wipro",
     "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l2-at-wipro-4496095642",
+    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l2-at-wipro-4496300478",
     "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
   },
   {
@@ -357,46 +392,11 @@
     "reason": "stale LinkedIn listing: 99 days old"
   },
   {
-    "title": "CYBER SECURITY ANALYST L3",
-    "company": "Wipro",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l3-at-wipro-4501734876",
-    "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
-  },
-  {
-    "title": "Security Analyst III - IN",
-    "company": "Rackspace",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/security-analyst-iii-in-at-rackspace-4493739325",
-    "reason": "senior role: \\b(security|cyber|soc|infosec|analyst|engineer)\\b.{0,50}\\biii\\b"
-  },
-  {
     "title": "L3 SOC Analyst",
     "company": "UST",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/l3-soc-analyst-at-ust-4475694596",
     "reason": "senior role: \\bl[23456]\\s+(soc|security|cyber|infosec)\\s+(analyst|engineer|specialist)\\b"
-  },
-  {
-    "title": "IT Security Analyst (Intermediate)",
-    "company": "GuestTek Interactive Entertainment Ltd.",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/it-security-analyst-intermediate-at-guesttek-interactive-entertainment-ltd-4492389013",
-    "reason": "senior role: \\b(security|cyber|soc|infosec|it)\\b.{0,30}\\bintermediate\\b"
-  },
-  {
-    "title": "Information Security Analyst",
-    "company": "Pico",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-pico-4465910294",
-    "reason": "stale LinkedIn listing: 92 days old"
-  },
-  {
-    "title": "SOC Analyst L2",
-    "company": "Innspark",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/soc-analyst-l2-at-innspark-4495085911",
-    "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
   },
   {
     "title": "[AICTE] All InternshipsLiveEvery live opening across Bharat",
