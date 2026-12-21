@@ -1,34 +1,426 @@
 [
   {
-    "title": "Junior Security Operations Center Analyst",
-    "company": "Owens & Minor",
+    "title": "L2 Cyber Security Operations Analyst - VOIS",
+    "company": "VOIS",
+    "source": "linkedin",
+    "score": 2,
+    "reason": "Mid-level title disqualifies",
+    "passed": false
+  },
+  {
+    "title": "DATA ANALYST INTERN - WALKIN INTERVIEW",
+    "company": "Global Consulting GC.",
+    "source": "linkedin",
+    "score": 2,
+    "reason": "non-cybersecurity role",
+    "passed": false
+  },
+  {
+    "title": "L3 Junior Analyst \u2013 Investigations & Insider Threat",
+    "company": "MitKat Advisory",
+    "source": "linkedin",
+    "score": 3,
+    "reason": "Title suffix L3 disqualifies candidate",
+    "passed": false
+  },
+  {
+    "title": "Cybersecurity Analyst ( Rotational Shifts)",
+    "company": "FIS",
+    "source": "linkedin",
+    "score": 6,
+    "reason": "Entry-level status unclear, borderline",
+    "passed": false
+  },
+  {
+    "title": "Network Security Engineer",
+    "company": "Unisys",
+    "source": "linkedin",
+    "score": 6,
+    "reason": "Potential experience mismatch",
+    "passed": false
+  },
+  {
+    "title": "SOC Analyst \u2013 Endpoint & Network Security Operations",
+    "company": "Delta6Labs",
+    "source": "linkedin",
+    "score": 6,
+    "reason": "Not entry-level",
+    "passed": false
+  },
+  {
+    "title": "Cloud Security Analyst",
+    "company": "Coralogix",
+    "source": "linkedin",
+    "score": 6,
+    "reason": "Insufficient entry-level info provided",
+    "passed": false
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "company": "Cisive",
+    "source": "linkedin",
+    "score": 6,
+    "reason": "No entry-level indicator present",
+    "passed": false
+  },
+  {
+    "title": "Credit Risk & Analytics Intern",
+    "company": "Times Internet",
+    "source": "linkedin",
+    "score": 6,
+    "reason": "Not cybersecurity role",
+    "passed": false
+  },
+  {
+    "title": "Security Operations Analyst",
+    "company": "Trellix",
+    "source": "linkedin",
+    "score": 6,
+    "reason": "Borderline, no explicit entry-level",
+    "passed": false
+  },
+  {
+    "title": "Security Analyst, InfoSec (Threat Hunting)",
+    "company": "Kroll",
+    "source": "linkedin",
+    "score": 6,
+    "reason": "No entry-level mention present",
+    "passed": false
+  },
+  {
+    "title": "Cyber Threat Management Analyst, Specialist - Secure AI Enablement",
+    "company": "Vanguard India",
+    "source": "linkedin",
+    "score": 6,
+    "reason": "Borderline fit",
+    "passed": false
+  },
+  {
+    "title": "IT Security Analyst",
+    "company": "nVent",
+    "source": "linkedin",
+    "score": 6,
+    "reason": "Missing entry-level keyword mention",
+    "passed": false
+  },
+  {
+    "title": "Summer intern - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Bengaluru",
+    "company": "EY",
     "source": "linkedin",
     "score": 7,
-    "reason": "AI skipped \u2014 all Groq models exhausted/unavailable today",
+    "reason": "Relevant but not pure SOC",
     "passed": true
   },
   {
-    "title": "Cyber Security Intern",
-    "company": "MediNex Workforce",
+    "title": "Summer intern - Business Consulting Risk - TMT - CNS - RISK - PROCESS & CONTROLS - Mumbai",
+    "company": "EY",
+    "source": "linkedin",
+    "score": 7,
+    "reason": "Limited cyber relevance, but entry",
+    "passed": true
+  },
+  {
+    "title": "Compliance Associate",
+    "company": "Newfold Digital",
+    "source": "linkedin",
+    "score": 7,
+    "reason": "Entry-level compliance role fit",
+    "passed": true
+  },
+  {
+    "title": "Junior Threat Analyst",
+    "company": "Prudent Technologies and Consulting, Inc.",
+    "source": "linkedin",
+    "score": 7,
+    "reason": "Entry-level SOC role",
+    "passed": true
+  },
+  {
+    "title": "Junior GRC Analyst",
+    "company": "Welocity.ai",
+    "source": "linkedin",
+    "score": 7,
+    "reason": "Strong technical, minimal GRC experience",
+    "passed": true
+  },
+  {
+    "title": "Cyber Security Analyst",
+    "company": "Mantle Solutions",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong SOC and VAPT fit",
+    "passed": true
+  },
+  {
+    "title": "Security Operations Center Analyst",
+    "company": "Alvaria CX",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "Junior Security Engineer",
+    "company": "noon",
     "source": "linkedin",
     "score": 8,
     "reason": "Strong relevant experience, good fit",
     "passed": true
   },
   {
-    "title": "Cyber Security Analyst Intern",
-    "company": "College KakshA",
+    "title": "ITGICIT1 - IT Cyber Security (India) T2",
+    "company": "Guidehouse",
     "source": "linkedin",
-    "score": 9,
+    "score": 8,
     "reason": "Strong SOC fit",
     "passed": true
   },
   {
-    "title": "Junior Cyber Security Analyst",
-    "company": "Descrptive\u00ae",
+    "title": "Associate Information Security Analyst",
+    "company": "NTT DATA, Inc.",
     "source": "linkedin",
-    "score": 9,
+    "score": 8,
+    "reason": "Strong SOC detection fit",
+    "passed": true
+  },
+  {
+    "title": "Analyst - Tech Consulting - National - CNS - TC - Cyber Security - Noida",
+    "company": "EY",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong alignment",
+    "passed": true
+  },
+  {
+    "title": "Associate Engineer, Defensive Security Operations",
+    "company": "News Corp",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "Associate Security Operations Analyst",
+    "company": "IDX\u2122",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong SOC fit, good experience",
+    "passed": true
+  },
+  {
+    "title": "Cyber Threat Intelligence Intern",
+    "company": "Arete",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong relevant skills, good fit",
+    "passed": true
+  },
+  {
+    "title": "Intern - Governance, Risk, Compliance (Internal Audit)",
+    "company": "ACCA Careers",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong fit for GRC internship",
+    "passed": true
+  },
+  {
+    "title": "Security Engineer (L1)",
+    "company": "NTT DATA, Inc.",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong SOC & VAPT fit",
+    "passed": true
+  },
+  {
+    "title": "Associate Cybersecurity Ops - T1 Analyst",
+    "company": "Amgen",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Entry-level SOC role",
+    "passed": true
+  },
+  {
+    "title": "Infosec Engineer",
+    "company": "Nemetschek Group",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong match, entry-level appropriate role",
+    "passed": true
+  },
+  {
+    "title": "Cyber Defense Analyst",
+    "company": "Ralliant",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong SOC and detection fit",
+    "passed": true
+  },
+  {
+    "title": "Security Operations Analyst",
+    "company": "Comscore, Inc.",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "ITGICIT1 - IT Cyber Security (India) T2",
+    "company": "Guidehouse",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong relevant experience, good fit",
+    "passed": true
+  },
+  {
+    "title": "Information Security Analyst - Exposure Management",
+    "company": "MathWorks",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong skill match, entry-level",
+    "passed": true
+  },
+  {
+    "title": "Assistant - Information Security",
+    "company": "Everise",
+    "source": "linkedin",
+    "score": 8,
     "reason": "Strong SOC and VAPT fit",
+    "passed": true
+  },
+  {
+    "title": "Associate Engineer, Enterprise Security",
+    "company": "News Corp",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong relevant experience, good fit",
+    "passed": true
+  },
+  {
+    "title": "IAM Operations Associate-Cyber Managed Services - Operate",
+    "company": "PwC Acceleration Center India",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "IAM operations fit",
+    "passed": true
+  },
+  {
+    "title": "Analyst, Cyber Risk & Governance [T500-31373]",
+    "company": "Talent500",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong technical, some governance gap",
+    "passed": true
+  },
+  {
+    "title": "Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
+    "company": "EY",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong forensics, good entry-level fit",
+    "passed": true
+  },
+  {
+    "title": "Abuse Mitigation & Compliance Associate",
+    "company": "Newfold Digital",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong security fit",
+    "passed": true
+  },
+  {
+    "title": "Vulnerability Management Engineer",
+    "company": "Jobgether",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Good match, entry-level suitable",
+    "passed": true
+  },
+  {
+    "title": "Vulnerability Management Analyst",
+    "company": "Infosys",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong SOC/VAPT fit",
+    "passed": true
+  },
+  {
+    "title": "L1 SOC Analyst",
+    "company": "UST",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "SOC Analyst",
+    "company": "MoonPay",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "strong entry-level fit",
+    "passed": true
+  },
+  {
+    "title": "SOC Analyst",
+    "company": "Larsen & Toubro",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong SOC fit, good experience",
+    "passed": true
+  },
+  {
+    "title": "CDI - CSIRT Analyst - Internet specialist -F/H",
+    "company": "STMicroelectronics",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong SOC fit, entry-level candidate",
+    "passed": true
+  },
+  {
+    "title": "MDR Analyst",
+    "company": "Palo Alto Networks",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "Associate Analyst - Cyber Defence Center",
+    "company": "Fresenius Medical Care",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Entry-level SOC fit candidate",
+    "passed": true
+  },
+  {
+    "title": "BDO RISE is Hiring SOC Analyst with Microsoft Sentinel Experience Across Locations!",
+    "company": "BDO RISE",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Missing Sentinel experience",
+    "passed": true
+  },
+  {
+    "title": "Endpoint Security Analyst",
+    "company": "Cognizant",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong SOC and VAPT fit",
+    "passed": true
+  },
+  {
+    "title": "Cyber Threat Management Analyst, Specialist - Secure AI Enablement",
+    "company": "Vanguard",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "Threat Defense Analyst [T500-31206]",
+    "company": "Talent500",
+    "source": "linkedin",
+    "score": 8,
+    "reason": "Strong SOC and detection fit",
     "passed": true
   },
   {
@@ -36,23 +428,7 @@
     "company": "Delta6Labs",
     "source": "linkedin",
     "score": 9,
-    "reason": "Strong fit, relevant experience",
-    "passed": true
-  },
-  {
-    "title": "Junior Cybersecurity Analyst",
-    "company": "TalentConnect",
-    "source": "linkedin",
-    "score": 9,
-    "reason": "Strong SOC detection fit",
-    "passed": true
-  },
-  {
-    "title": "Cyber Security Analyst",
-    "company": "eHealth Technologies",
-    "source": "linkedin",
-    "score": 9,
-    "reason": "Strong SOC and VAPT fit",
+    "reason": "Strong SOC/cloud fit",
     "passed": true
   },
   {
@@ -60,7 +436,7 @@
     "company": "Axentriax by Elevate Labs",
     "source": "linkedin",
     "score": 9,
-    "reason": "strong alignment",
+    "reason": "Strong SOC & VAPT fit",
     "passed": true
   },
   {
@@ -68,7 +444,7 @@
     "company": "Xander Continental LLP",
     "source": "linkedin",
     "score": 9,
-    "reason": "Strong relevant experience and skills",
+    "reason": "Strong SOC and VAPT fit",
     "passed": true
   },
   {
@@ -76,7 +452,15 @@
     "company": "CyberVajra",
     "source": "linkedin",
     "score": 9,
-    "reason": "Strong relevant experience and skills",
+    "reason": "Strong relevant experience, good fit",
+    "passed": true
+  },
+  {
+    "title": "Cyber Security Intern",
+    "company": "Jobs4PanIndia",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC and VAPT skills",
     "passed": true
   },
   {
@@ -84,7 +468,15 @@
     "company": "JobSPhere",
     "source": "linkedin",
     "score": 9,
-    "reason": "Strong relevant experience and skills",
+    "reason": "strong fit",
+    "passed": true
+  },
+  {
+    "title": "Trainee Security Analyst",
+    "company": "Jobgether",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC fit",
     "passed": true
   },
   {
@@ -92,7 +484,239 @@
     "company": "ProArch",
     "source": "linkedin",
     "score": 9,
+    "reason": "Strong SOC/detection fit",
+    "passed": true
+  },
+  {
+    "title": "Junior Security Operations Center Analyst",
+    "company": "Owens & Minor",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "Cyber Security Analyst (SOC)",
+    "company": "Garmin Hyderabad",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC fit, relevant experience",
+    "passed": true
+  },
+  {
+    "title": "[CDAC] Cyber Security & Forensics",
+    "company": "CDAC",
+    "source": "govt_portals",
+    "score": 9,
+    "reason": "Internship, cybersecurity fit, India-based",
+    "passed": true
+  },
+  {
+    "title": "Security Operations Center Analyst",
+    "company": "ECI",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC skills, fresher candidate",
+    "passed": true
+  },
+  {
+    "title": "Security Operations Center Analyst",
+    "company": "Owens & Minor",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "Security Operations Center Analyst",
+    "company": "Soffit Infrastructure Services (P) Ltd",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC fit, entry-level",
+    "passed": true
+  },
+  {
+    "title": "Cyber Security Analyst",
+    "company": "eHealth Technologies",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC/VAPT fit",
+    "passed": true
+  },
+  {
+    "title": "Associate Information Security Analyst",
+    "company": "Eurofins",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong entry-level fit, relevant skills",
+    "passed": true
+  },
+  {
+    "title": "Application Security Analyst",
+    "company": "DailyRounds / Marrow",
+    "source": "linkedin",
+    "score": 9,
     "reason": "Strong relevant experience, good fit",
+    "passed": true
+  },
+  {
+    "title": "Technology Risk - Intern",
+    "company": "BDO EDGE",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "Data Center Security Intern, Data Center Security",
+    "company": "Amazon Web Services (AWS)",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong relevant cybersecurity experience",
+    "passed": true
+  },
+  {
+    "title": "SOC Trainee",
+    "company": "eSec Forte\u00ae Technologies",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "Security Analyst",
+    "company": "UltraViolet Cyber",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC and detection fit",
+    "passed": true
+  },
+  {
+    "title": "Cybersecurity SOC Analyst",
+    "company": "Russell Investments",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC fit, entry-level candidate",
+    "passed": true
+  },
+  {
+    "title": "InfoSec L1 SOC Analyst",
+    "company": "Zoetis",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "Security Operations Analyst",
+    "company": "Version 1",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "Cyber Security Incident Analyst - VOIS",
+    "company": "VOIS",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "Digital Forensics & Insider Risk Analyst",
+    "company": "Shell",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong digital forensics skill alignment",
+    "passed": true
+  },
+  {
+    "title": "Associate SOC Engineer",
+    "company": "IDX\u2122",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "Cyber Risk Analyst I",
+    "company": "Sophos",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC and detection fit",
+    "passed": true
+  },
+  {
+    "title": "Junior Consultant \u2013 Vulnerability Assessment, Penetration Testing & Red Teaming",
+    "company": "Clearwater",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong VAPT and SOC fit",
+    "passed": true
+  },
+  {
+    "title": "SOC Analyst - L1",
+    "company": "UST",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC and detection fit",
+    "passed": true
+  },
+  {
+    "title": "L1 SOC Analyst",
+    "company": "AlifCloud IT Consulting Pvt. Ltd.",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC fit, experienced intern",
+    "passed": true
+  },
+  {
+    "title": "L1 SOC Analyst",
+    "company": "AlifCloud IT Consulting Pvt. Ltd.",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC and VAPT fit",
+    "passed": true
+  },
+  {
+    "title": "SOC/CDC Analyst",
+    "company": "Rohde & Schwarz",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "SOC Analyst",
+    "company": "Flexis IT",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC detection fit",
+    "passed": true
+  },
+  {
+    "title": "OT SOC Analyst",
+    "company": "Rockwell Automation",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC fit",
+    "passed": true
+  },
+  {
+    "title": "SOC Analyst",
+    "company": "NEXPLAY SECURE",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC and detection fit",
+    "passed": true
+  },
+  {
+    "title": "Security Analyst, gTech Risk Solutions",
+    "company": "Google",
+    "source": "linkedin",
+    "score": 9,
+    "reason": "Strong SOC and VAPT fit",
     "passed": true
   }
 ]
