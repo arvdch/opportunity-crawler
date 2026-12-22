@@ -1,19 +1,5 @@
 [
   {
-    "title": "Larpathon",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://larpathon1.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
-    "title": "Agora Edtech Sprint (HCM)",
-    "company": "DevPost",
-    "source": "google_news",
-    "url": "https://agora-edtech-sprint-hcm.devpost.com/",
-    "reason": "keyword-miss (score 0)"
-  },
-  {
     "title": "evensonarisnord",
     "company": "DevPost",
     "source": "google_news",
@@ -102,6 +88,20 @@
     "company": "DevPost",
     "source": "google_news",
     "url": "https://scc-healthcare-hackathon.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "FrostByte",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://frost-byte.devpost.com/",
+    "reason": "keyword-miss (score 0)"
+  },
+  {
+    "title": "DragonHacks 2027: Fire and Ice",
+    "company": "DevPost",
+    "source": "google_news",
+    "url": "https://dragonhacks-2027.devpost.com/",
     "reason": "keyword-miss (score 0)"
   },
   {
@@ -5131,25 +5131,18 @@
     "reason": "keyword-miss (score 0)"
   },
   {
-    "title": "Security Engineer Intern",
-    "company": "Fam",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/security-engineer-intern-at-fam-4470925821",
-    "reason": "stale LinkedIn listing: 89 days old"
-  },
-  {
     "title": "Internship - Video Analyst",
     "company": "Beyond Key",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/internship-video-analyst-at-beyond-key-4473022640",
-    "reason": "stale LinkedIn listing: 84 days old"
+    "reason": "stale LinkedIn listing: 85 days old"
   },
   {
     "title": "SMO ANALYST INTERNSHIP",
     "company": "AATMIA DIGITAL MARKETING AND SECURITY PRIVATE LIMITED",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/smo-analyst-internship-at-aatmia-digital-marketing-and-security-private-limited-4448588953",
-    "reason": "stale LinkedIn listing: 138 days old"
+    "reason": "stale LinkedIn listing: 139 days old"
   },
   {
     "title": "CYBER SECURITY ANALYST L3",
@@ -5170,14 +5163,14 @@
     "company": "Mantle Solutions",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/associate-security-operations-at-mantle-solutions-4478757941",
-    "reason": "stale LinkedIn listing: 69 days old"
+    "reason": "stale LinkedIn listing: 70 days old"
   },
   {
     "title": "SOC Analyst (Tier 2)",
     "company": "aeroqube inc.",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/soc-analyst-tier-2-at-aeroqube-inc-4320533329",
-    "reason": "stale LinkedIn listing: 413 days old"
+    "reason": "stale LinkedIn listing: 414 days old"
   },
   {
     "title": "Analyst II-Cyber Defense",
@@ -5191,14 +5184,14 @@
     "company": "Soffit Infrastructure Services (P) Ltd",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/soc-analyst-security-analyst-%E2%80%93-l2-at-soffit-infrastructure-services-p-ltd-4487280939",
-    "reason": "stale LinkedIn listing: 47 days old"
+    "reason": "stale LinkedIn listing: 48 days old"
   },
   {
     "title": "Security Analyst",
     "company": "Arrise Solutions (India) Pvt. Ltd.",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/security-analyst-at-arrise-solutions-india-pvt-ltd-4494385218",
-    "reason": "stale LinkedIn listing: 52 days old"
+    "reason": "stale LinkedIn listing: 53 days old"
   },
   {
     "title": "Intrusion Analyst III",
@@ -5213,13 +5206,6 @@
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/l2-soc-analyst-at-glopros-4500671863",
     "reason": "senior role: \\bl[23456]\\s+(soc|security|cyber|infosec)\\s+(analyst|engineer|specialist)\\b"
-  },
-  {
-    "title": "Information Security Analyst",
-    "company": "Eurofins",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-eurofins-4475773969",
-    "reason": "stale LinkedIn listing: 74 days old"
   },
   {
     "title": "Security Analyst III - IN",
@@ -5247,14 +5233,14 @@
     "company": "Fortuna Cysec",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/security-analyst-i-at-fortuna-cysec-4439306966",
-    "reason": "stale LinkedIn listing: 164 days old"
+    "reason": "stale LinkedIn listing: 165 days old"
   },
   {
     "title": "Information Security Analyst",
     "company": "Pico",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/information-security-analyst-at-pico-4465910294",
-    "reason": "stale LinkedIn listing: 97 days old"
+    "reason": "stale LinkedIn listing: 98 days old"
   },
   {
     "title": "IT Security Analyst (Intermediate)",
@@ -5268,27 +5254,20 @@
     "company": "BrightLine Management Solutions",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/cyber-security-associate-at-brightline-management-solutions-4448996863",
-    "reason": "stale LinkedIn listing: 138 days old"
+    "reason": "stale LinkedIn listing: 139 days old"
   },
   {
     "title": "SOC ANALYST",
     "company": "Value Point Systems Pvt Ltd",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/soc-analyst-at-value-point-systems-pvt-ltd-4451136361",
-    "reason": "stale LinkedIn listing: 133 days old"
-  },
-  {
-    "title": "SOC ANALYST",
-    "company": "Value Point Systems Pvt Ltd",
-    "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/soc-analyst-at-value-point-systems-pvt-ltd-4375356251",
-    "reason": "stale LinkedIn listing: 276 days old"
+    "reason": "stale LinkedIn listing: 134 days old"
   },
   {
     "title": "CYBER SECURITY ANALYST L2",
     "company": "Wipro",
     "source": "linkedin",
-    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l2-at-wipro-4496300478",
+    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-l2-at-wipro-4496095642",
     "reason": "senior role: \\b(?<!l[123]\\s)(analyst|engineer|specialist)\\s+(l[23456])\\b"
   },
   {
@@ -5303,21 +5282,35 @@
     "company": "Pineswift Technologies",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/junior-endpoint-security-analyst-at-pineswift-technologies-4483355430",
-    "reason": "stale LinkedIn listing: 58 days old"
+    "reason": "stale LinkedIn listing: 59 days old"
   },
   {
     "title": "Junior Security Analyst \u2013 WAF & HA Load Balancing",
     "company": "Pineswift Technologies",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/junior-security-analyst-%E2%80%93-waf-ha-load-balancing-at-pineswift-technologies-4449482548",
-    "reason": "stale LinkedIn listing: 138 days old"
+    "reason": "stale LinkedIn listing: 139 days old"
   },
   {
     "title": "Junior Analyst \u2013 Investigations & Insider Threat",
     "company": "MitKat Advisory",
     "source": "linkedin",
     "url": "https://in.linkedin.com/jobs/view/junior-analyst-%E2%80%93-investigations-insider-threat-at-mitkat-advisory-4463503977",
-    "reason": "stale LinkedIn listing: 104 days old"
+    "reason": "stale LinkedIn listing: 105 days old"
+  },
+  {
+    "title": "Cyber Security Analyst",
+    "company": "SHI Solutions India Pvt. Ltd.",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/cyber-security-analyst-at-shi-solutions-india-pvt-ltd-4483364976",
+    "reason": "stale LinkedIn listing: 54 days old"
+  },
+  {
+    "title": "SOC ANALYST",
+    "company": "Value Point Systems Pvt Ltd",
+    "source": "linkedin",
+    "url": "https://in.linkedin.com/jobs/view/soc-analyst-at-value-point-systems-pvt-ltd-4375356251",
+    "reason": "stale LinkedIn listing: 277 days old"
   },
   {
     "title": "L3 SOC Analyst",
